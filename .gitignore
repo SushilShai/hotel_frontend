@@ -1,6 +1,12 @@
 # Ignore everything
 *
 
-# But keep these:
+# Keep src folder and its contents
 !src/
+!src/**
+
+# Keep package.json
 !package.json
+
+# Keep .gitignore itself
+!.gitignore
