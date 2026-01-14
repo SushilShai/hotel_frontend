@@ -13,9 +13,9 @@ import {
   Plus,
   Edit2,
   Trash2,
-  UserPlus,
-  LogIn,
-  LogOut,
+  // UserPlus,
+  // LogIn,
+  // LogOut,
   Search,
   Eye,
   Loader
@@ -408,7 +408,7 @@ const Dashboard = () => {
           </div>
         </div>
 
-        {/* Quick Actions */}
+        {/* Quick Actions
         <div className="bg-white rounded-xl border border-gray-200 p-5">
           <h3 className="text-lg font-semibold text-gray-900 mb-4">Quick Actions</h3>
           <div className="space-y-3">
@@ -441,7 +441,7 @@ const Dashboard = () => {
               Add Guest
             </button>
           </div>
-        </div>
+        </div>*/}
       </div>
 
       {/* Main Content Grid */}

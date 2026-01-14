@@ -22,8 +22,8 @@ import { fetchCafeOrders } from '../services/cafeService';
 import type { Table, TableStats } from '../services/tableService';
 import type { CafeOrder } from '../services/cafeService';
 
-const OrderBill = ({ order, ref }: { order: CafeOrder, ref: any }) => (
-  <div ref={ref} className="p-4 bg-white text-black font-mono text-xs max-w-[300px] mx-auto print:max-w-full print:w-full print:p-0 leading-tight">
+const OrderBill = ({ order, ref }: { order: CafeOrder, ref?: React.RefObject<HTMLDivElement | null> }) => (
+  <div ref={ref} className="p-4 bg-white text-black font-mono text-xs max-w-\[300px\] mx-auto print:max-w-full print:w-full print:p-0 leading-tight">
     <div className="text-center border-b border-black border-dashed pb-2 mb-2">
       <h2 className="text-lg font-bold uppercase tracking-wider mb-1">Hotel Luxe</h2>
       <p>123 Street Name, City</p>
@@ -53,7 +53,7 @@ const OrderBill = ({ order, ref }: { order: CafeOrder, ref: any }) => (
       <tbody>
         {order.items.map((item, idx) => (
           <tr key={idx}>
-            <td className="py-1 pr-1 truncate max-w-[120px]">{item.foodItemName}</td>
+            <td className="py-1 pr-1 truncate max-w-\[120px\]">{item.foodItemName}</td>
             <td className="text-right py-1 align-top">{item.quantity}</td>
             <td className="text-right py-1 align-top">{(item.price * item.quantity).toFixed(0)}</td>
           </tr>
